@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameHub - Play Games Online</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🎮</span>
+                <span class="logo-text">GameHub</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link">GAMES</a></li>
+                <li><a href="#" class="nav-link">SHOP</a></li>
+                <li><a href="#" class="nav-link">NEWS</a></li>
+                <li><a href="#" class="nav-link">FEATURES</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="nav-btn theme-btn">🌙</button>
+                <button class="nav-btn user-btn">👤</button>
+                <button class="nav-btn cart-btn">🛒</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="images/ChatGPT Image Jun 15, 2026, 10_55_52 AM.png" alt="Shadow Wars" class="hero-bg-image">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">SHADOW WARS: GLOBAL ESPORTS CUP</h1>
+            <p class="hero-subtitle">Team Elite vs Team Secret</p>
+            <button type="button" onclick="window.open('copy1.html', '_blank')" class="btn btn-primary">Learn More</button>
+        </div>
+    </section>
+
+    <!-- Featured Games Section -->
+    <section class="games-section">
+        <div class="container">
+            <h2 class="section-title">FEATURED GAMES</h2>
+            
+            <!-- Carousel 1 -->
+            <div class="carousel-section">
+                <div class="carousel-container">
+                    <div class="carousel">
+                        <div class="carousel-item">
+                            <div class="carousel-image" style="background-image: url('images/z7937805066415_c28dd0dc1b2a2ee3fd7fd5825aab1f01.jpg'); background-size: cover; background-position: center;"></div>
+                            <div class="carousel-text">
+                                <h3>The Witcher, 60% Off</h3>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="carousel-image" style="background-image: url('images/z7937805082372_ed7a69a81313d71a3459f3b34f4daf59.jpg'); background-size: cover; background-position: center;"></div>
+                            <div class="carousel-text">
+                                <h3>Whats New in Middle-earth</h3>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="carousel-image" style="background-image: url('images/z7937805099194_406a19df4c7d4dc626f75c838ca1576c.jpg'); background-size: cover; background-position: center;"></div>
+                            <div class="carousel-text">
+                                <h3>Soul Sacrifice Review</h3>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="carousel-image" style="background-image: url('images/z7937805066412_68a2ac296f86958b1d188f0fcff7bc75.jpg'); background-size: cover; background-position: center;"></div>
+                            <div class="carousel-text">
+                                <h3>Bloodborne – First Try!</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn carousel-btn-prev" onclick="scrollCarousel(-1, 0)">❮</button>
+                <button class="carousel-btn carousel-btn-next" onclick="scrollCarousel(1, 0)">❯</button>
+            </div>
+
+            <!-- Carousel 2 -->
+            <div class="carousel-section" style="margin-top: 3rem;">
+                <div class="carousel-container">
+                    <div class="carousel">
+                        <div class="carousel-item">
+                            <div class="carousel-image" style="background-image: url('images/z7937805066415_c28dd0dc1b2a2ee3fd7fd5825aab1f01.jpg'); background-size: cover; background-position: center;"></div>
+                            <div class="carousel-text">
+                                <h3>Half-Life 3</h3>
+                                <div class="star-rating">★★★★★</div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="carousel-image" style="background-image: url('images/z7937805082372_ed7a69a81313d71a3459f3b34f4daf59.jpg'); background-size: cover; background-position: center;"></div>
+                            <div class="carousel-text">
+                                <h3>Assassin's Creed 4</h3>
+                                <div class="star-rating">★★★★★</div>
+                                <div class="price">$21.00</div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="carousel-image" style="background-image: url('images/z7937805099194_406a19df4c7d4dc626f75c838ca1576c.jpg'); background-size: cover; background-position: center;"></div>
+                            <div class="carousel-text">
+                                <h3>Neverwinter</h3>
+                                <div class="star-rating">★★★★★</div>
+                                <div class="price">$13.99</div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="carousel-image" style="background-image: url('images/z7937805066412_68a2ac296f86958b1d188f0fcff7bc75.jpg'); background-size: cover; background-position: center;"></div>
+                            <div class="carousel-text">
+                                <h3>Risen 3</h3>
+                                <div class="star-rating">★★★★★</div>
+                                <div class="price">$9.99</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn carousel-btn-prev" onclick="scrollCarousel(-1, 1)">❮</button>
+                <button class="carousel-btn carousel-btn-next" onclick="scrollCarousel(1, 1)">❯</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tournament Section -->
+    <section class="tournament-section">
+        <div class="container">
+            <h2 class="section-title">ACTIVE TOURNAMENTS</h2>
+            <div class="tournament-grid">
+                <div class="tournament-card">
+                    <div class="tournament-header">
+                        <h3>Esports Cup 2026</h3>
+                        <span class="badge live">LIVE</span>
+                    </div>
+                    <p class="tournament-info">Prize Pool: $100,000</p>
+                    <p class="tournament-info">Players: 256</p>
+                    <button class="btn btn-small">Join Now</button>
+                </div>
+                <div class="tournament-card">
+                    <div class="tournament-header">
+                        <h3>Speed Run Challenge</h3>
+                        <span class="badge upcoming">UPCOMING</span>
+                    </div>
+                    <p class="tournament-info">Prize Pool: $50,000</p>
+                    <p class="tournament-info">Players: 128</p>
+                    <button class="btn btn-small">Register</button>
+                </div>
+                <div class="tournament-card">
+                    <div class="tournament-header">
+                        <h3>Global Clash</h3>
+                        <span class="badge live">LIVE</span>
+                    </div>
+                    <p class="tournament-info">Prize Pool: $75,000</p>
+                    <p class="tournament-info">Players: 512</p>
+                    <button class="btn btn-small">Watch</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news-section">
+        <div class="container">
+            <h2 class="section-title">LATEST NEWS</h2>
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-image" style="background-image: url('images/z7937805099194_406a19df4c7d4dc626f75c838ca1576c.jpg'); background-size: cover; background-position: center;"></div>
+                    <div class="news-content">
+                        <span class="news-date">June 15, 2026</span>
+                        <h3>New Game Announcement</h3>
+                        <p>Discover the latest addition to our gaming platform with stunning graphics and immersive gameplay.</p>
+                        <a href="#" class="news-link">Read More →</a>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-image" style="background-image: url('images/z7937805082372_ed7a69a81313d71a3459f3b34f4daf59.jpg'); background-size: cover; background-position: center;"></div>
+                    <div class="news-content">
+                        <span class="news-date">June 12, 2026</span>
+                        <h3>Tournament Results</h3>
+                        <p>See the highlights from last week's intense competitive matches and champion interviews.</p>
+                        <a href="#" class="news-link">Read More →</a>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-image" style="background-image: url('images/z7937805066415_c28dd0dc1b2a2ee3fd7fd5825aab1f01.jpg'); background-size: cover; background-position: center;"></div>
+                    <div class="news-content">
+                        <span class="news-date">June 10, 2026</span>
+                        <h3>Summer Update Released</h3>
+                        <p>Experience new features, improved gameplay balance, and exclusive cosmetics in our summer update.</p>
+                        <a href="#" class="news-link">Read More →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About GameHub</h4>
+                    <p>The ultimate platform for gaming and esports enthusiasts worldwide.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Games</a></li>
+                        <li><a href="#">Tournaments</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">Discord</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GameHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+<p id="demo">abc</p>
+    <script>
+document.getelementbyid("demo")
+    </script>
+</body>
+</html>
