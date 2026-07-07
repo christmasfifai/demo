@@ -1,0 +1,22 @@
+<html>
+<head> <title>Thay đổi thuộc tính của trang Web</title>
+</head>
+<script language="Javascript">
+function CapNhat()
+{
+  document.title = document.getElementById('TieuDe').value;
+  document.bgColor = document.getElementById('MauNen').value;
+  document.fgColor = document.getElementById('MauChu').value;
+  window.defaultStatus = document.getElementById('TrangThai').value;
+}
+</script>
+<body>
+<h2>Nhập vào các giá trị và nhấn nút Thay đổi</h2>
+<input type="text" id="TieuDe" name="TieuDe" value="Tiêu đề mới">
+<input type="text" id="MauNen" name="MauNen" value="Nhập màu vào đây (ví dụ blue)"> <BR>
+<input type="text" id="MauChu" name="MauChu" value="Nhập màu chữ vào đây (ví dụ white)">
+<input type="text" id="TrangThai" name="TrangThai" value="Nhập dòng trạng thái vào đây"> <BR>
+<input type="button" name="ThayDoi" value="Thay đổi"
+onclick="CapNhat();">
+</body>
+</html>

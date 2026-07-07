@@ -1,0 +1,13 @@
+function checkLeapYear(year) {
+//3 điều kiện để check
+if ((0 == year % 4) && (0 != year % 100) || (0 == year
+% 400)) {
+
+console.log(year + ' là năm nhuận');
+} else {
+console.log(year + ' không phải năm nhuận');
+}
+}
+// Nhận đầu vào
+const year = prompt('Enter a year:');
+checkLeapYear(year);
