@@ -1,11 +1,131 @@
 <!doctype html>
-<html lang="en">
+<html lang="vi">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Lazadafakeee</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <script src="main.js"></script>
+    <div class="page">
+      <header class="header">
+        <div class="brand">
+          <img src="logo-lazada-png.png" alt="Logo" class="logo-img" />
+          <div class="brand-text"></div>
+        </div>
+
+        <form class="search-box" onsubmit="return handleSearch(event);">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Nhập từ khóa..."
+            required
+          />
+          <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+
+        <div class="header-actions">
+          <button class="nav-btn" type="button" aria-label="Giỏ hàng">
+            <i class="fas fa-shopping-cart"></i>
+          </button>
+        </div>
+      </header>
+
+      <main class="main-content">
+        <section class="hero-card">
+          <div class="slider">
+            <div class="slides">
+              <img src="a1.avif" alt="Ảnh 1" />
+              <img src="a2.avif" alt="Ảnh 2" />
+              <img src="a3.avif" alt="Ảnh 3" />
+              <img src="a4.avif" alt="Ảnh 4" />
+              <img src="a5.avif" alt="Ảnh 5" />
+              <img src="a6.avif" alt="Ảnh 6" />
+              <img src="a7.avif" alt="Ảnh 7" />
+              <img src="a8.avif" alt="Ảnh 8" />
+              <img src="a9.avif" alt="Ảnh 9" />
+              <img src="a10.avif" alt="Ảnh 10" />
+            </div>
+            <div class="dots"></div>
+          </div>
+        </section>
+
+        <section class="info-grid">
+          <article class="info-card">
+            <div class="card-top">
+              <div>
+                <h3>LazMall</h3>
+                <p>100% Authentic Brands</p>
+              </div>
+              <img src="giay1.jpg" alt="Giày thể thao" class="info-icon" />
+            </div>
+          </article>
+          <article class="info-card">
+            <div class="card-top">
+              <div>
+                <h3>Top Up</h3>
+                <p>Cheap Mobile & 4G TopUp!</p>
+              </div>
+              <div class="icon-box">
+                <img src="topup.jpg" alt="Top up" />
+              </div>
+            </div>
+          </article>
+          <article class="info-card">
+            <div class="card-top">
+              <div>
+                <h3>Flash Sale</h3>
+                <p>Giảm giá nhanh mỗi ngày.</p>
+              </div>
+              <div class="icon-box">
+                <i class="fas fa-bolt"></i>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="flash-sale">
+          <div class="flash-sale-content">
+            <span class="badge">Flash Sale</span>
+          </div>
+        </section>
+
+        <section class="sale-bar">
+          <div class="sale-bar-left">
+            <div class="sale-copy">
+              <span class="sale-status">Đang bán</span>
+              <span class="sale-subtitle">Kết thúc trong</span>
+            </div>
+            <div class="countdown">
+              <div class="time" id="hour">03</div>
+              <span>:</span>
+              <div class="time" id="minute">00</div>
+              <span>:</span>
+              <div class="time" id="second">00</div>
+            </div>
+          </div>
+          <button class="flash-sale-btn" type="button">
+            MUA SẮM TOÀN BỘ SẢN PHẨM
+          </button>
+        </section>
+
+        <section class="sale-products">
+          <div class="section-heading">
+            <h2>Ưu đãi giảm giá</h2>
+            <button class="view-more" type="button">Xem thêm</button>
+          </div>
+          <div class="product-grid"></div>
+        </section>
+      </main>
+      <footer class="footer">
+        <p>© 2026 lazada fake</p>
+        <p>Hỗ trợ 24/7 · Giao hàng toàn quốc</p>
+      </footer>
+    </div>
+    <script src="./main.js"></script>
   </body>
 </html>
